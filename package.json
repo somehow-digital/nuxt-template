@@ -10,7 +10,6 @@
 		"build": "nuxt build",
 		"dev": "nuxt dev",
 		"generate": "nuxt generate",
-		"preview": "nuxt preview",
 		"prepare": "concurrently --group --prefix-colors 'auto' 'pnpm:prepare:*'",
 		"prepare:hooks": "vp config --no-agent",
 		"prepare:nuxt": "nuxt prepare",
