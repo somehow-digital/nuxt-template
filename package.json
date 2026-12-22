@@ -44,6 +44,6 @@
 		"eslint": "^10.0.0",
 		"knip": "^6.0.0",
 		"typescript": "^6.0.0",
-		"vite-plus": "1.10.0"
+		"vite-plus": "1.11.1"
 	}
 }
